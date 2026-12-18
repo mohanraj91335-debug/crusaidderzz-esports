@@ -1,4 +1,3 @@
-
 export type GuildMatch = {
   id: string;
   match_date: string;
@@ -10,4 +9,13 @@ export type GuildMatch = {
   total_kills: number;
   match_points: number;
   created_at?: string;
+};
+
+export type Tournament = {
+  id: string;
+  name: string;
+  status: string;
+  start_date: string | null;
+  registration_limit: number | null;
+  description: string | null;
 };
